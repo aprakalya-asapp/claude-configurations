@@ -30,7 +30,7 @@ claude auth login
 claude
 
 # Run a one-shot prompt and exit
-claude -p "Summarise the changes in the last 5 commits"
+claude -p "Summarize the changes in the last 5 commits"
 
 # Continue the most recent conversation
 claude --continue
@@ -80,7 +80,7 @@ Claude Code supports [Model Context Protocol](https://modelcontextprotocol.io) s
 
 ## Global settings
 
-`~/.claude/settings.json` controls default behaviour across all projects:
+`~/.claude/settings.json` controls default behavior across all projects:
 
 ```jsonc
 {
